@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:12:49.917Z",
+  "updated": "2026-12-01T01:30:36.579Z",
   "channels": [
     {
       "id": "UCjvXTW3qG91V7-LVdoxUcsg",
@@ -35,6 +35,18 @@
     }
   ],
   "videos": [
+    {
+      "id": "jDa0PE8k-5o",
+      "t": "The three fruits puzzle",
+      "c": "UCYO_jab_esuFRV4b17AJtAw",
+      "d": "2026-11-30T21:30:49Z"
+    },
+    {
+      "id": "FLadXppbuE0",
+      "t": "Lecture 15 on Topic 10: Metallic Glass",
+      "c": "UCEBb1b_L6zDS3xTUrIALZOw",
+      "d": "2026-11-30T19:15:06Z"
+    },
     {
       "id": "jug6QtFEuUA",
       "t": "আধুনিক দাসত্ব থেকে প্রকৃত মুক্তি কীভাবে? | দাসপ্রথা ও ইসলাম",
@@ -109,7 +121,7 @@
     },
     {
       "id": "qbsb9DpdZ6s",
-      "t": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+      "t": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
       "c": "UCYO_jab_esuFRV4b17AJtAw",
       "d": "2026-11-17T16:43:16Z"
     },
@@ -280,12 +292,6 @@
       "t": "Lecture 20 on Topic 14: Optical Fibers and Waveguides",
       "c": "UCEBb1b_L6zDS3xTUrIALZOw",
       "d": "2026-11-13T15:12:52Z"
-    },
-    {
-      "id": "y-0r4c_VhhE",
-      "t": "Lecture 15 on Topic 10: Metallic Glass",
-      "c": "UCEBb1b_L6zDS3xTUrIALZOw",
-      "d": "2026-11-13T15:12:51Z"
     },
     {
       "id": "YdMzhXY4npc",
@@ -2161,7 +2167,7 @@
     },
     {
       "id": "GlYgs6v2YfU",
-      "t": "Cross-entropy: Compression ratios as loss functions | Compression & Intelligence, part 2",
+      "t": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
       "c": "UCYO_jab_esuFRV4b17AJtAw",
       "d": "2026-07-16T11:56:04Z"
     },
@@ -3007,7 +3013,7 @@
     },
     {
       "id": "l6DKRf-fAAM",
-      "t": "How to invent entropy | Compression & Intelligence, part 1",
+      "t": "How to invent entropy | Compression is Intelligence, part 1",
       "c": "UCYO_jab_esuFRV4b17AJtAw",
       "d": "2026-06-07T11:49:51Z"
     },
@@ -8512,12 +8518,6 @@
       "t": "But what is a neural network? | Deep learning chapter 1",
       "c": "UCYO_jab_esuFRV4b17AJtAw",
       "d": "2017-10-05T15:11:25Z"
-    },
-    {
-      "id": "MzRCDLre1b4",
-      "t": "Some light quantum mechanics (with minutephysics)",
-      "c": "UCYO_jab_esuFRV4b17AJtAw",
-      "d": "2017-09-13T14:06:26Z"
     },
     {
       "id": "smIdInCQ-kU",
