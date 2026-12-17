@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:54:16.467Z",
+  "updated": "2026-12-17T05:13:25.572Z",
   "channels": [
     {
       "id": "UCjvXTW3qG91V7-LVdoxUcsg",
@@ -35,6 +35,12 @@
     }
   ],
   "videos": [
+    {
+      "id": "j2OwxOGwadU",
+      "t": "This solution defies* expectations",
+      "c": "UCYO_jab_esuFRV4b17AJtAw",
+      "d": "2026-12-16T22:51:55Z"
+    },
     {
       "id": "HtSFSNomCTA",
       "t": "Problem of Evil-ই নাস্তিকদের সবচেয়ে দুর্বল যুক্তি",
@@ -8506,12 +8512,6 @@
       "t": "The hardest problem on the hardest test",
       "c": "UCYO_jab_esuFRV4b17AJtAw",
       "d": "2017-12-08T15:04:57Z"
-    },
-    {
-      "id": "tIeHLnjs5U8",
-      "t": "Backpropagation calculus | Deep Learning Chapter 4",
-      "c": "UCYO_jab_esuFRV4b17AJtAw",
-      "d": "2017-11-03T14:08:09Z"
     },
     {
       "id": "KduIzGhnb5c",
